@@ -1,0 +1,17 @@
+{
+ "name": "vlm_donut",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "accuracy not above chance",
+ "metric": "word read accuracy (100 synthetic 6-letter word images)",
+ "value": 0.0,
+ "chance": 0.05,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.014,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 08:13",
+ "notes": "Donut base (Kim et al. 2022), SynthDoG reading task; weights naver-clova-ix/donut-base; examples ['', '', '']; pass threshold 0.05 (chance about 0); seed 777"
+}
